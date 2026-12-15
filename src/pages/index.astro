@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Controles from '../components/Controles.astro';
+import Tablero from '../components/Tablero.astro';
+---
+<Base titulo="Encaja | Rompecabezas">
+  <main id="app">
+    <Encabezado />
+    <Controles />
+    <Tablero />
+  </main>
+</Base>
+
+<script>
+  import '../scripts/online.js';
+</script>
